@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mô Phỏng Vật Lí 3D - Áp Suất Bình Nước 20L (KHTN 8)",
+  "description": "Ứng dụng mô phỏng thí nghiệm Vật lí 3D tương tác giải thích vì sao cần có lỗ nhỏ trên nắp bình nước để nước chảy ra qua vòi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
